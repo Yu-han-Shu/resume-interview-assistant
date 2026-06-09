@@ -1,0 +1,13 @@
+.env
+.claude/
+__pycache__/
+*.py[cod]
+
+uploads/
+*.log
+屏幕截图 *.png
+251870150钱旺 251870149潘俊豪 251830021束宇涵第13周作业.docx
+
+.venv/
+venv/
+env/
